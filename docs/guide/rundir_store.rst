@@ -173,8 +173,8 @@ Where the space goes
      ...
     Largest 7 entries
      STATUS    SIZE  SHARE      LAST USED  CREATED  RUNS  HOST   PACKAGE  PROJECT
-     ok        1.8G  █████▌        2d ago 200d ago   540  a9550  soc      ~/projects/soc-top
-     orphan  900.0M  ██▊          75d ago  80d ago     4  a9550  exp      ~/projects/old-exp
+     ok        1.8G  █████▌        2d ago 200d ago   540  host1  soc      ~/projects/soc-top
+     orphan  900.0M  ██▊          75d ago  80d ago     4  host1  exp      ~/projects/old-exp
      ...
     By project ...
     Reclaimable: 960.0M safe (2 orphaned/retargeted)  ·  790.1M to review (3 ...)
